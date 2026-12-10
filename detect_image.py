@@ -12,8 +12,8 @@ from ultralytics import YOLO
 BASE_DIR = Path(__file__).resolve().parent                     # WORKPLACE 폴더
 
 MODEL_PATH = BASE_DIR / "best.pt"
-INPUT_DIR = BASE_DIR / "detect_input"      # 탐지할 사진 폴더
-OUTPUT_DIR = BASE_DIR / "detect_output"    # 결과 저장 폴더
+INPUT_DIR = BASE_DIR / "detect_input"      # 탐지할 사진 폴더 만들어서 탐지할 이미지 넣으면 됩니다.
+OUTPUT_DIR = BASE_DIR / "detect_output"    # 결과 저장 폴더 만드시면 됩니다.
 CONF = 0.25                                # 신뢰도 기준 (0.05~0.95)
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
